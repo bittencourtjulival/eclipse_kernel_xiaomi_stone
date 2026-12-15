@@ -11,4 +11,7 @@
 };
 
 &soc {
+	qcom,cam-res-mgr {
+		gpios-shared = <393 406 407>;
+	};
 };

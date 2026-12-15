@@ -7,6 +7,12 @@
 };
 
 &soc {
+	qcom,cam-res-mgr {
+		gpios-shared = <393 406 407>;
+	};
+};
+
+&soc {
 	cam_vaf_ldo: gpio-regulator@0 {
 		compatible = "regulator-fixed";
 		enable-active-high;

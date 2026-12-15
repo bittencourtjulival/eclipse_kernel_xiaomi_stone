@@ -2155,7 +2155,7 @@ int cam_sensor_core_power_up(struct cam_sensor_power_ctrl_t *ctrl,
 		case SENSOR_STANDBY:
 		case SENSOR_CUSTOM_GPIO1:
 		case SENSOR_CUSTOM_GPIO2:
-			if (no_gpio) {
+			if (no_gpio && no_gpio != -EBUSY) {
 				if (power_setting->seq_type != SENSOR_CUSTOM_GPIO1) {
 					CAM_ERR(CAM_SENSOR, "request gpio failed");
 					goto power_up_failed;
